@@ -1,0 +1,7 @@
+Date,Description,Category,Payer,Amount,Shares
+2026-11-15 10:30,Monthly Groceries,Groceries,Bhavya,2500.00,Bhavya:500.00|Arpit:500.00|Dhwanika:500.00|Ayati:500.00|Chaitanya:500.00
+2026-11-16 14:15,Wi-Fi Bill,Utilities,Arpit,1000.00,Bhavya:200.00|Arpit:200.00|Dhwanika:200.00|Ayati:200.00|Chaitanya:200.00
+2026-11-17 19:40,Electricity Bill,Utilities,Dhwanika,1500.00,Bhavya:300.00|Arpit:300.00|Dhwanika:300.00|Ayati:300.00|Chaitanya:300.00
+2026-11-18 21:00,Group Dinner,Food & Dining,Ayati,900.00,Bhavya:350.00|Ayati:300.00|Chaitanya:250.00
+2026-11-19 11:00,Cleaning Supplies,Household Supplies,Chaitanya,450.00,Bhavya:90.00|Arpit:90.00|Dhwanika:90.00|Ayati:90.00|Chaitanya:90.00
+  
